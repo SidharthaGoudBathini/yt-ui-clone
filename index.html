@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube Clone</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+
+    <div class="nav-left">
+      <button id="menu-btn">☰</button>
+      <h2>YouTube</h2>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="Search">
+      <button>🔍</button>
+    </div>
+
+    <div class="nav-right">
+      <button>📹</button>
+      <button>🔔</button>
+      <img src="https://i.pravatar.cc/40" alt="profile">
+    </div>
+
+  </header>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <ul>
+        <li class="active">🏠 Home</li>
+        <li>🔥 Trending</li>
+        <li>🎵 Music</li>
+        <li>🎮 Gaming</li>
+        <li>📰 News</li>
+        <li>🏆 Sports</li>
+        <li>📚 Library</li>
+        <li>🕒 History</li>
+      </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+      <!-- Categories -->
+      <div class="categories">
+        <button class="active-cat">All</button>
+        <button>Music</button>
+        <button>Programming</button>
+        <button>Gaming</button>
+        <button>Live</button>
+        <button>Movies</button>
+        <button>Podcasts</button>
+        <button>Technology</button>
+      </div>
+
+      <!-- Videos -->
+      <div class="video-grid">
+
+        <div class="video-card">
+          <img class="thumbnail" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" alt="thumbnail">
+
+          <div class="video-info">
+            <img class="channel-icon" src="https://i.pravatar.cc/50?img=11" alt="channel">
+
+            <div>
+              <h4>Build Modern Websites Using HTML CSS JavaScript</h4>
+              <p>Code Academy</p>
+              <span>1.2M views • 2 days ago</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <img class="thumbnail" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop" alt="thumbnail">
+
+          <div class="video-info">
+            <img class="channel-icon" src="https://i.pravatar.cc/50?img=15" alt="channel">
+
+            <div>
+              <h4>JavaScript Full Course for Beginners</h4>
+              <p>Dev Master</p>
+              <span>850K views • 1 week ago</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <img class="thumbnail" src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop" alt="thumbnail">
+
+          <div class="video-info">
+            <img class="channel-icon" src="https://i.pravatar.cc/50?img=20" alt="channel">
+
+            <div>
+              <h4>Top Tech Gadgets You Must Try in 2026</h4>
+              <p>Tech World</p>
+              <span>500K views • 5 days ago</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <img class="thumbnail" src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?q=80&w=1200&auto=format&fit=crop" alt="thumbnail">
+
+          <div class="video-info">
+            <img class="channel-icon" src="https://i.pravatar.cc/50?img=5" alt="channel">
+
+            <div>
+              <h4>React JS Crash Course 2026</h4>
+              <p>Frontend Hub</p>
+              <span>2M views • 3 weeks ago</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <img class="thumbnail" src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=1200&auto=format&fit=crop" alt="thumbnail">
+
+          <div class="video-info">
+            <img class="channel-icon" src="https://i.pravatar.cc/50?img=25" alt="channel">
+
+            <div>
+              <h4>UI UX Design Trends Explained</h4>
+              <p>Creative Minds</p>
+              <span>430K views • 6 days ago</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <img class="thumbnail" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1200&auto=format&fit=crop" alt="thumbnail">
+
+          <div class="video-info">
+            <img class="channel-icon" src="https://i.pravatar.cc/50?img=8" alt="channel">
+
+            <div>
+              <h4>Build Responsive Portfolio Websites</h4>
+              <p>Web Design Pro</p>
+              <span>700K views • 4 days ago</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
